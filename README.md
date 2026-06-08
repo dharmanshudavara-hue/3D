@@ -1,51 +1,46 @@
-# 🎨 ITom Dev | Interactive 3D WebGL Portfolio
+# 🎨 3D Interactive Portfolio | HTML • JavaScript • SCSS
 
 <div align="center">
-  <img src="https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react" alt="React" />
-  <img src="https://img.shields.io/badge/Three.js-0.182-black?style=for-the-badge&logo=threedotjs" alt="Three.js" />
-  <img src="https://img.shields.io/badge/R3F-9.4-purple?style=for-the-badge&logo=react" alt="React Three Fiber" />
-  <img src="https://img.shields.io/badge/GSAP-3.14-green?style=for-the-badge&logo=greensock" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Vite-7.2-646CFF?style=for-the-badge&logo=vite" alt="Vite" />
+  <img src="https://img.shields.io/badge/HTML-53.5%25-red?style=for-the-badge&logo=html5" alt="HTML" />
+  <img src="https://img.shields.io/badge/JavaScript-43.5%25-yellow?style=for-the-badge&logo=javascript" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SCSS-2.9%25-blue?style=for-the-badge&logo=sass" alt="SCSS" />
+  <img src="https://img.shields.io/badge/CSS-0.1%25-1572B6?style=for-the-badge&logo=css3" alt="CSS" />
 </div>
 
 <br/>
 
-Welcome to the open-source repository of **Tomasz "ITom" Szmajda's** interactive 3D Web Developer portfolio. This project pushes the limits of modern web technologies by blending spatial WebGL computing, complex React ecosystems, and highly optimized frontend engineering.
+Welcome to the open-source repository of a modern **Interactive 3D Web Portfolio**. This project showcases interactive 3D visualizations and engaging web experiences using vanilla JavaScript and modern web technologies.
 
 > [!NOTE]
-> Ensure hardware acceleration is enabled in your browser settings to experience the smooth 60 FPS high-tier rendering of this application.
+> Ensure JavaScript is enabled and your browser supports modern web technologies for the best experience.
 
-## 🚀 Key Performance Architectures (2026 Standards)
+## 📊 Project Language Composition
 
-This application is strictly optimized for cross-device operability, achieving zero lag spikes even on mobile processors through several bespoke architectural implementations:
+- **HTML**: 53.5% - Semantic markup and structure
+- **JavaScript**: 43.5% - Core interactivity and 3D logic
+- **SCSS**: 2.9% - Advanced styling and animations
+- **CSS**: 0.1% - Additional stylesheet support
 
-1. **Invisible Semantic SEO Fallback:** Bypasses WebGL canvas SEO limitations via strategic `sr-only-seo` indexing DOM injections, rendering fully visible semantic trees to native search-engine crawlers without mounting heavy bundles.
-2. **Asynchronous Shader Compilation:** Enforces `gl.compileAsync` during the Preloading phase inside a hidden `RoomWarmup` Suspense boundary. This allows Three.js to pre-compile complex materials asynchronously without blocking the main React update thread.
-3. **Baked Global Tinting & Lighing Extraction:** Replaced real-time WebGL shadow maps and infinite light rays with baked-in global textures (`apply_global_tint.js`), dropping the GPU compute overhead entirely while maintaining visual depth.
-4. **DOM Mutation Bypassing:** Critical animation properties (like SVG preloader states tracking 130+ concurrent HTTP texture requests) write directly to the `ref.current.style`, intentionally bypassing React’s `setState` render cycles to conserve CPU.
-5. **Adaptive Device Tiering:** Auto-detects `navigator.deviceMemory`, hardware concurrency, and viewport sizes to scale WebGL resolutions (`dpr`), antialiasing algorithms, and texture loading strictness on the fly.
+## 🚀 Features
+
+This application provides:
+
+1. **Interactive 3D Visualization:** Engaging 3D graphics rendered with modern JavaScript
+2. **Responsive Design:** Optimized for cross-device compatibility
+3. **Smooth Animations:** High-performance animations and transitions
+4. **Performance Optimized:** Efficient rendering and loading strategies
+5. **SEO Friendly:** Semantic HTML structure for better search engine visibility
 
 ---
 
-## 🏗️ 3D Scene Architecture
+## 🏗️ Project Architecture
 
-```mermaid
-graph TD;
-    A[App.jsx] --> B[SceneProvider Context];
-    A --> C[canvas];
-    A --> D[2D DOM / SEO / HUD];
-    
-    C --> E[Experience.jsx];
-    E --> F[RoomWarmup Pre-compiler];
-    E --> G[Infinite Corridor Manager];
-    
-    G --> H[Gallery Room];
-    G --> I[Studio Room];
-    G --> J[Contact Room];
-    G --> K[About Room];
-    
-    H -.-> L{useTexture & useGLTF};
-    L -.-> M(GPU Memory);
+```
+├── index.html           # Main HTML entry point
+├── styles/              # SCSS and CSS stylesheets
+├── js/                  # JavaScript modules and logic
+├── assets/              # Images and media files
+└── README.md            # This file
 ```
 
 ---
@@ -56,34 +51,74 @@ To run this application natively on your local machine:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ITomPoland/portfolio-itom.git
-   cd portfolio-itom
+   git clone https://github.com/dharmanshudavara-hue/3D.git
+   cd 3D
    ```
 
-2. **Install dependencies:**
-   Make sure you are on Node.js v20+.
+2. **Install dependencies (if using npm):**
    ```bash
    npm install
    ```
 
 3. **Start the local Dev Server:**
    ```bash
-   npm run dev
+   # Using a local server (e.g., Live Server or Python)
+   python -m http.server 8000
+   # or use Live Server extension in VS Code
    ```
 
-> [!IMPORTANT]
-> Since this project heavily utilizes `vite-plugin-compression` and hundreds of high-res textures, your initial local load might take a few seconds as the dev-server buffers asset delivery. For performance testing, always run `npm run build && npm run preview`.
+4. **Open in browser:**
+   Navigate to `http://localhost:8000` in your web browser.
+
+---
+
+## 📁 Project Structure
+
+```
+3D/
+├── index.html           # Main application entry point
+├── styles/
+│   ├── main.scss        # Main SCSS file
+│   ├── variables.scss   # SCSS variables and mixins
+│   └── style.css        # Compiled/additional CSS
+├── js/
+│   ├── main.js          # Main JavaScript file
+│   ├── modules/         # Modular JavaScript components
+│   └── utils/           # Utility functions
+├── assets/              # Images and media resources
+└── README.md            # Documentation
+```
+
+---
 
 ## 🤝 Contributing & Feedback
 
-All PRs improving the shader physics, 3D math logic, or component memoization runtimes are welcome. Please refer to our new `.github` Issue and Pull Request templates when submitting!
+All PRs improving the code quality, performance, or user experience are welcome! 
+
+### How to Contribute:
 
 1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingRoom`)
-3. Commit your Changes (`git commit -m 'feat: Added realistic liquid simulation to Contact Room'`)
-4. Push to the Branch (`git push origin feature/AmazingRoom`)
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'feat: Add amazing feature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
 ---
 
-*Designed and Developed by [Tomasz Szmajda (ITom Dev)](https://itomdev.com).*
+## 📄 License
+
+This project is open source. Feel free to use it as a reference or starting point for your own projects.
+
+---
+
+## 👨‍💻 Author
+
+**Author:** Dharmonshu Davara  
+**GitHub:** [@dharmanshudavara-hue](https://github.com/dharmanshudavara-hue)  
+**Repository:** [3D Interactive Portfolio](https://github.com/dharmanshudavara-hue/3D)  
+
+---
+
+**Last Updated:** June 8, 2026
+
+*Built with HTML, JavaScript, and SCSS for modern web experiences.*
